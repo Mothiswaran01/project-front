@@ -1,0 +1,75 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 20px;
+}
+
+.buttons button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* LIGHTBOX */
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#lightbox img {
+    width: 70%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+#caption {
+    color: white;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* BUTTONS */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.prev { left: 30px; }
+.next { right: 30px; }

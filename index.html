@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Simple Image Gallery</h2>
+
+
+<div class="buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animals')">Animals</button>
+    <button onclick="filterImages('city')">City</button>
+</div>
+
+
+<div class="gallery">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+         data-category="nature"
+         data-name="Nature -Indian Mountain Lake"
+         onclick="openLightbox(0)">
+
+    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
+         data-category="nature"
+         data-name="Nature - Sun Rise"
+         onclick="openLightbox(1)">
+
+    <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d"
+         data-category="animals"
+         data-name="Animal - Indian Lion"
+         onclick="openLightbox(2)">
+
+    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?"
+         data-category="animals"
+         data-name="Animal - Cat"
+         onclick="openLightbox(3)">
+
+    <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da"
+         data-category="city"
+         data-name="Agra City"
+         onclick="openLightbox(4)">
+
+    <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f"
+         data-category="city"
+         data-name="Mumbai City"
+         onclick="openLightbox(5)">
+</div>
+
+
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">✖</span>
+    <span class="prev" onclick="changeImage(-1)">❮</span>
+    <img id="lightImg">
+    <span class="next" onclick="changeImage(1)">❯</span>
+    <p id="caption"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
